@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T19:15:45.520552Z",
+  "generated_at": "2026-11-29T11:43:16.751315Z",
   "total_faculty": 2747,
   "departments": [
     "Medicine \u2014 Cardiology",
@@ -7112,7 +7112,8 @@
       "source": "wp_rest:ud_entry",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "OVERRIDE:Diaz-Gonzalez de Ferris M"
     },
     {
       "name": "Neal deJong",
