@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:43:16.751315Z",
-  "total_faculty": 2747,
+  "generated_at": "2026-12-06T11:41:40.128521Z",
+  "total_faculty": 2745,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -2714,16 +2714,6 @@
         "Lineberger Comprehensive Cancer Center"
       ],
       "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/1R1h0lkBOmGkE/bibliography/public/\\/public"
-    },
-    {
-      "name": "Elizabeth Gorsuch",
-      "profile_url": "https://www.med.unc.edu/medicine/hematology/people/elizabeth-gorsuch-ma/",
-      "department": "Medicine \u2014 Hematology",
-      "role": "",
-      "source": "wp_rest:ud_entry",
-      "departments": [
-        "Medicine \u2014 Hematology"
-      ]
     },
     {
       "name": "Hendrik Van Deventer",
@@ -9864,6 +9854,16 @@
       "source": "wp_rest:ud_entry",
       "departments": [
         "Surgery \u2014 Plastic & Reconstructive Surgery"
+      ]
+    },
+    {
+      "name": "Elise Abken",
+      "profile_url": "https://www.med.unc.edu/psych/people/elise-abken-md/",
+      "department": "Psychiatry",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Psychiatry"
       ]
     },
     {
@@ -17837,6 +17837,16 @@
       ]
     },
     {
+      "name": "Sarah Cunningham",
+      "profile_url": "https://www.med.unc.edu/radiology/people/sarah-cunningham-phd/",
+      "department": "Radiology",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Radiology"
+      ]
+    },
+    {
       "name": "Connor Lutz",
       "profile_url": "https://www.med.unc.edu/radiology/people/connor-lutz/",
       "department": "Radiology",
@@ -18111,16 +18121,6 @@
     {
       "name": "Bahareh Gholami",
       "profile_url": "https://www.med.unc.edu/radiology/people/bahareh-gholami-md/",
-      "department": "Radiology",
-      "role": "",
-      "source": "wp_rest:ud_entry",
-      "departments": [
-        "Radiology"
-      ]
-    },
-    {
-      "name": "Samuel Ostrum",
-      "profile_url": "https://www.med.unc.edu/radiology/people/samuel-ostrum-md/",
       "department": "Radiology",
       "role": "",
       "source": "wp_rest:ud_entry",
@@ -21272,16 +21272,6 @@
       ]
     },
     {
-      "name": "Morgan Patterson",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/morgan-patterson/",
-      "department": "Emergency Medicine",
-      "role": "",
-      "source": "wp_rest:directory",
-      "departments": [
-        "Emergency Medicine"
-      ]
-    },
-    {
       "name": "Gabriel Morosoff",
       "profile_url": "https://www.med.unc.edu/emergmed/directory/gabriel-morosoff/",
       "department": "Emergency Medicine",
@@ -21534,16 +21524,6 @@
     {
       "name": "Montika Bush",
       "profile_url": "https://www.med.unc.edu/emergmed/directory/montika-bush/",
-      "department": "Emergency Medicine",
-      "role": "",
-      "source": "wp_rest:directory",
-      "departments": [
-        "Emergency Medicine"
-      ]
-    },
-    {
-      "name": "Jonathan Jones",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/jonathan-jones/",
       "department": "Emergency Medicine",
       "role": "",
       "source": "wp_rest:directory",
@@ -23695,7 +23675,7 @@
       ]
     },
     {
-      "name": "Fabricio Sales",
+      "name": "Fabricio R. Sales",
       "profile_url": "https://www.med.unc.edu/ophth/directory/fabricio-sales/",
       "department": "Ophthalmology",
       "role": "",
