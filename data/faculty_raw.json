@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:41:40.128521Z",
-  "total_faculty": 2745,
+  "generated_at": "2026-12-13T17:19:25.539735Z",
+  "total_faculty": 2746,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -810,6 +810,16 @@
       ]
     },
     {
+      "name": "Ravikant Varanasi",
+      "profile_url": "https://www.med.unc.edu/medicine/gi/people/ravikant-varanasi-md/",
+      "department": "Medicine \u2014 Gastroenterology & Hepatology",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Medicine \u2014 Gastroenterology & Hepatology"
+      ]
+    },
+    {
       "name": "Trevor S. Barlowe",
       "profile_url": "https://www.med.unc.edu/medicine/gi/people/trevor-s-barlowe-md-mcsr/",
       "department": "Medicine \u2014 Gastroenterology & Hepatology",
@@ -1322,6 +1332,16 @@
     {
       "name": "Henrik Toft S\u00f8rensen",
       "profile_url": "https://www.med.unc.edu/medicine/gi/people/henrik-toft-sorensen-md-phd-dmsc-dsc/",
+      "department": "Medicine \u2014 Gastroenterology & Hepatology",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Medicine \u2014 Gastroenterology & Hepatology"
+      ]
+    },
+    {
+      "name": "Christina S. Gainey",
+      "profile_url": "https://www.med.unc.edu/medicine/gi/people/christina-s-gainey-md/",
       "department": "Medicine \u2014 Gastroenterology & Hepatology",
       "role": "",
       "source": "wp_rest:ud_entry",
@@ -2723,6 +2743,16 @@
       "source": "wp_rest:ud_entry",
       "departments": [
         "Medicine \u2014 Hematology"
+      ]
+    },
+    {
+      "name": "Erin Sigler",
+      "profile_url": "https://www.med.unc.edu/medicine/hospitalmedicine/people/erin-sigler-md-mba/",
+      "department": "Medicine \u2014 Hospital Medicine",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Medicine \u2014 Hospital Medicine"
       ]
     },
     {
@@ -4622,16 +4652,6 @@
       "source": "wp_rest:ud_entry",
       "departments": [
         "Medicine \u2014 Nephrology & Hypertension"
-      ]
-    },
-    {
-      "name": "Monica Pernia Marin",
-      "profile_url": "https://www.med.unc.edu/medicine/oncology/people/monica-pernia-marin-md/",
-      "department": "Medicine \u2014 Oncology",
-      "role": "",
-      "source": "wp_rest:ud_entry",
-      "departments": [
-        "Medicine \u2014 Oncology"
       ]
     },
     {
@@ -9857,6 +9877,16 @@
       ]
     },
     {
+      "name": "Eryn Haynes MSW",
+      "profile_url": "https://www.med.unc.edu/psych/people/eryn-haynes-msw-lcsw-lcas/",
+      "department": "Psychiatry",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Psychiatry"
+      ]
+    },
+    {
       "name": "Elise Abken",
       "profile_url": "https://www.med.unc.edu/psych/people/elise-abken-md/",
       "department": "Psychiatry",
@@ -14376,6 +14406,16 @@
       ]
     },
     {
+      "name": "Alexander A. Ismail",
+      "profile_url": "https://www.med.unc.edu/neurology/people/alexander-a-ismail-do/",
+      "department": "Neurology",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Neurology"
+      ]
+    },
+    {
       "name": "Colleen Stack",
       "profile_url": "https://www.med.unc.edu/neurology/people/colleen-stack-md-mba/",
       "department": "Neurology",
@@ -15775,16 +15815,6 @@
     {
       "name": "Anne Z. Steiner",
       "profile_url": "https://www.med.unc.edu/obgyn/people/anne-z-steiner-md/",
-      "department": "Obstetrics & Gynecology",
-      "role": "",
-      "source": "wp_rest:ud_entry",
-      "departments": [
-        "Obstetrics & Gynecology"
-      ]
-    },
-    {
-      "name": "Antonia Decker",
-      "profile_url": "https://www.med.unc.edu/obgyn/people/antonia-decker/",
       "department": "Obstetrics & Gynecology",
       "role": "",
       "source": "wp_rest:ud_entry",
@@ -18573,16 +18603,6 @@
     {
       "name": "Melania Bula",
       "profile_url": "https://www.med.unc.edu/radiology/people/melania-bula/",
-      "department": "Radiology",
-      "role": "",
-      "source": "wp_rest:ud_entry",
-      "departments": [
-        "Radiology"
-      ]
-    },
-    {
-      "name": "Carolina Guimaraes",
-      "profile_url": "https://www.med.unc.edu/radiology/people/carolina-guimaraes/",
       "department": "Radiology",
       "role": "",
       "source": "wp_rest:ud_entry",
@@ -21462,28 +21482,8 @@
       ]
     },
     {
-      "name": "Mehul D. Patel",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/mehul-patel/",
-      "department": "Emergency Medicine",
-      "role": "",
-      "source": "wp_rest:directory",
-      "departments": [
-        "Emergency Medicine"
-      ]
-    },
-    {
       "name": "Judith E. Tintinalli",
       "profile_url": "https://www.med.unc.edu/emergmed/directory/judith-tintinalli/",
-      "department": "Emergency Medicine",
-      "role": "",
-      "source": "wp_rest:directory",
-      "departments": [
-        "Emergency Medicine"
-      ]
-    },
-    {
-      "name": "Eugenia B. Quackenbush",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/eugenia-quackenbush/",
       "department": "Emergency Medicine",
       "role": "",
       "source": "wp_rest:directory",
@@ -23162,6 +23162,16 @@
       "source": "wp_rest:directory",
       "departments": [
         "Orthopaedics"
+      ]
+    },
+    {
+      "name": "Nofrat Schwartz",
+      "profile_url": "https://www.med.unc.edu/ent/people/nofrat-schwartz-md/",
+      "department": "Otolaryngology / Head & Neck Surgery",
+      "role": "",
+      "source": "wp_rest:ud_entry",
+      "departments": [
+        "Otolaryngology / Head & Neck Surgery"
       ]
     },
     {
